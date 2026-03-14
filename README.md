@@ -1,0 +1,1 @@
+# Fix-PHP-hotspot-project-error-500
